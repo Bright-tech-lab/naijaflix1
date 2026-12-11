@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NaijaFlix Reviews</title>
+
+    <!-- Link CSS file -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">NAIJAFLIX</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#movies">Movies</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Homepage -->
+<section class="hero" id="home">
+    <h1>Discover the Best of <span>Nollywood</span></h1>
+    <p>Honest movie reviews, ratings and recommendations
+    to help you decide what to watch.</p>
+    <a href="#movies" class="btn">Explore Movies</a>
+</section>
+
+
+<section id="movies">
+    <h2>Latest <span>Movie Reviews</span></h2>
+
+    <div class="filters">
+        <button class="active" onclick="filterMovies('all',this)">All Movies</button>
+        <button onclick="filterMovies('Drama',this)">Drama</button>
+        <button onclick="filterMovies('Comedy',this)">Comedy</button>
+        <button onclick="filterMovies('Romance',this)">Romance</button>
+        <button onclick="filterMovies('Action',this)">Action</button>
+        <button onclick="filterMovies('Thriller',this)">Thriller</button>
+    </div>
+
+    <div class="movie-grid">
+
+        <div class="movie-card" data-genre="Drama">
+            <img src="/Assets/images/TheBlackBook.jpg" alt="The Black Book">
+            <div class="movie-info">
+                <h3>The Black Book</h3>
+                <p>Drama / Thriller</p>
+                <div class="stars" data-rating="4.5"></div>
+                <p>Rating: 4.5/5</p>
+                <button class="review-btn" onclick="toggleReview(this)">Read Review +</button>
+                <div class="review-content">
+                    A gripping story of revenge, justice and corruption.
+                    An engaging Nollywood production.
+                </div>
+            </div>
+        </div>
+
+        <div class="movie-card" data-genre="Action">
+            <img src="/Assets/images/Brotherhood.jpg" alt="Brotherhood">
+            <div class="movie-info">
+                <h3>Brotherhood</h3>
+                <p>Action / Drama</p>
+                <div class="stars" data-rating="4"></div>
+                <p>Rating: 4/5</p>
+                <button class="review-btn" onclick="toggleReview(this)">Read Review +</button>
+                <div class="review-content">
+                    An action-packed story exploring loyalty, family and difficult choices.
+                </div>
+            </div>
+        </div>
+
+        <div class="movie-card" data-genre="Romance">
+            <img src="/Assets/images/ASundayAffair.jpg" alt="A Sunday Affair">
+            <div class="movie-info">
+                <h3>A Sunday Affair</h3>
+                <p>Romance / Drama</p>
+                <div class="stars" data-rating="4.5"></div>
+                <p>Rating: 4.5/5</p>
+                <button class="review-btn" onclick="toggleReview(this)">Read Review +</button>
+                <div class="review-content">
+                    A romantic drama filled with emotional conflict and friendship.
+                </div>
+            </div>
+        </div>
+
+        <div class="movie-card" data-genre="Comedy">
+            <img src="/Assets/images/TheWeddingParty.jpg" alt="The Wedding Party">
+            <div class="movie-info">
+                <h3>The Wedding Party</h3>
+                <p>Comedy / Romance</p>
+                <div class="stars" data-rating="4"></div>
+                <p>Rating: 4/5</p>
+                <button class="review-btn" onclick="toggleReview(this)">Read Review +</button>
+                <div class="review-content">
+                    An entertaining romantic comedy featuring family drama and hilarious moments.
+                </div>
+            </div>
+        </div>
+
+        <div class="movie-card" data-genre="Thriller">
+            <img src="/Assets/images/KingOfBoys.jpg" alt="King of Boys">
+            <div class="movie-info">
+                <h3>King of Boys</h3>
+                <p>Thriller / Drama</p>
+                <div class="stars" data-rating="5"></div>
+                <p>Rating: 5/5</p>
+                <button class="review-btn" onclick="toggleReview(this)">Read Review +</button>
+                <div class="review-content">
+                    A powerful political crime thriller with suspense and impressive performances.
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <h2>About <span>Our Reviewer</span></h2>
+    <p>
+        Welcome to NaijaFlix Reviews, your destination for honest
+        and insightful Nigerian movie reviews.
+
+        We are passionate about Nollywood and committed to helping
+        movie lovers discover great films through honest opinions,
+        ratings and recommendations.
+    </p>
+</section>
+
+
+<section id="contact">
+    <h2>Contact <span>Us</span></h2>
+    <p>Have a movie recommendation or feedback? Send us a message.</p>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="text" placeholder="Subject" required>
+        <textarea placeholder="Write your message..." required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formMessage"></p>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 NaijaFlix Reviews. All Rights Reserved.</p>
+    <p>Celebrating Nollywood, One Review at a Time.</p>
+</footer>
+
+<!-- Link JavaScript file -->
+<script src="/JS/script.js"></script>
+
+</body>
+</html>
